@@ -188,6 +188,7 @@ This list is for websites, services, software, tools and more: everything that y
 - [Language PCB](https://github.com/Alhadis/language-pcb) - Syntax highlighting for various PCB formats.
 - [NinjaCalc](https://gbmhunter.github.io/NinjaCalc/) - An embedded engineering calculator toolbox for doing calculations in a breeze.
 - [Saturn PCB Design Toolkit](https://saturnpcb.com/saturn-pcb-toolkit/) - The Saturn PCB Toolkit is the best freeware resource for PCB related calculations you can find.
+- [PCB Trace Calculator](https://pcbtracecalculator.com/) - Free online PCB trace width, copper thickness and resistance calculators with IPC tables and worked examples.
 - [KiCanvas](https://kicanvas.org/) - An open source online viewer of KiCad schematics and boards.
 
 ## Development Board Retailers
